@@ -106,6 +106,7 @@
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0567-permutation-in-string](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0567-permutation-in-string/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0206-reverse-linked-list/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
