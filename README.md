@@ -22,6 +22,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0139-word-break](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0139-word-break/) | Medium |
+| [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0205-isomorphic-strings](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0205-isomorphic-strings/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -103,6 +104,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0567-permutation-in-string](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0567-permutation-in-string/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -160,4 +162,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0039-combination-sum/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
