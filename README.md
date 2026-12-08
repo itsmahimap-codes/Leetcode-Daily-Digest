@@ -104,6 +104,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0567-permutation-in-string](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0567-permutation-in-string/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -166,6 +167,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0876-middle-of-the-linked-list/) | Easy |
