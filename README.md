@@ -9,6 +9,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0136-single-number](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0136-single-number/) | Easy |
 | [0139-word-break](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0139-word-break/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0213-house-robber-ii](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0213-house-robber-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0300-longest-increasing-subsequence](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -52,6 +53,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -182,4 +184,8 @@
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0206-reverse-linked-list](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0206-reverse-linked-list/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 <!---LeetCode Topics End-->
