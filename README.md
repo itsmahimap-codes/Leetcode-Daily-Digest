@@ -18,6 +18,7 @@
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,6 +57,7 @@
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +119,7 @@
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -195,4 +198,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 <!---LeetCode Topics End-->
