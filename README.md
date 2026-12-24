@@ -56,6 +56,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Binary Search Tree
@@ -117,6 +118,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
@@ -199,4 +201,8 @@
 | ------- | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0232-implement-queue-using-stacks/) | Easy |
 <!---LeetCode Topics End-->
