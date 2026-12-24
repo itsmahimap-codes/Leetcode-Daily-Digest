@@ -16,6 +16,7 @@
 | [0322-coin-change](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -72,6 +73,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +116,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,4 +191,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/itsmahimap-codes/Leetcode-Daily-Digest/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 <!---LeetCode Topics End-->
